@@ -1,0 +1,19 @@
+.holiday-tabs-main-container {
+    display: flex;
+    flex-direction: row;
+    gap: 21px;
+    height: 30px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.indian-holiday-tab {
+    padding: 10px;
+    background-color: #000;
+    color: #fcfbff;
+    font-size: 15px;
+    border-radius: 4px;
+}
+.international-holiday-tab{
+    color: #000;
+    font-size: 15px;
+}

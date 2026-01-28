@@ -1,0 +1,10 @@
+.package-flight-main-container {
+    margin: 22px 29px 20px 58px;
+    border: 2px solid #aeaeaf;
+    border-radius: 8px;
+    min-height: 150px;
+    flex: 1; /* Takes up all remaining space next to sidebar */
+    display: flex;
+    flex-direction: column;
+    padding: 40px 40px 40px 45px;
+}

@@ -1,0 +1,125 @@
+.header-main-container {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #EEEEEE;
+    padding-right: 26px;
+}
+.header-logo-menu-container{
+    width: 240px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-right: 1px solid #EEEEEE;
+    align-items: center;
+    padding: 0 36px 0 30px;
+}
+.gogaga-logo {
+    color: #0a9690;
+    font-weight: 900;
+    line-height: 24px;
+    font-family: var(--main-font);
+}
+.logo-letter-green{
+    color: #6abc41;
+}
+.header-icon-boxes-container {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    align-items: center;
+}
+.three-box-main-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1px; 
+}
+.first-box{
+    height: 20px;
+    width: 10px;
+    border-radius: 2px;
+    border: 2px solid #494354;
+}
+.sec-third-box-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+.box {
+    height: 9px;
+    width: 9px;
+    border-radius: 2px;
+    border: 2px solid #494354;
+    margin-right: 18px;
+}
+
+.green-box {
+    border: 3px solid var(--green-color);
+}
+.blue-box {
+    border: 3px solid var(--blue-color);
+}
+.orange-box{
+    border: 3px solid var(--orange-color);
+}
+.green-icon {
+    color: var(--green-color);
+}
+.blue-icon {
+    color: var(--blue-color);
+}
+.orange-icon {
+    color: var(--orange-color);
+}
+.icon-box {
+    height: 34px;
+    width: 34px;
+    border-radius: 4px;
+    margin-right: 8px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    position: relative;
+}
+.count-container {
+    padding: 4px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+    position: absolute;
+    top:-16px;
+    right: -14px;
+}
+.total-filter-count{
+    background-color: var(--green-color);
+}
+.total-location-count{
+    background-color: var(--blue-color);
+}
+.total-notification-count {
+    background-color: var(--orange-color)
+}
+.profile {
+    background-color: #f9f9fb;
+    border-right: 1px solid #EEEEEE;
+    border-left: 1px solid #EEEEEE;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 225px;
+    padding: 0 16px;
+}
+.profile-name{
+    color: #c2c2c6;
+    font-size: 16px;
+    font-weight: 700;
+}

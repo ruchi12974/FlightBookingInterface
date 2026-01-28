@@ -1,0 +1,19 @@
+.package-tabs-container {
+    display: flex;
+    flex-direction: row;
+    gap: 28px;
+    height: 30px;
+    align-items: center;
+    margin-bottom: 26px;
+}
+.package-with-flight {
+    color: #000;
+    text-decoration: underline;
+    text-decoration-color: #000;
+    font-size: 15px;
+    font-weight: 700;
+}
+.package-without-flight {
+    color: #5d5d61;
+    font-size: 15px;
+}
